@@ -1,0 +1,27 @@
+# Venv environments excluded
+venv/
+.env
+
+#env wheels
+wheels/
+
+#folders
+models/
+
+#cache
+__pycache__/
+
+# generated research artifacts (regenerated from the prediction cache)
+# leading slash anchors to repo root so these don't match src/data/ etc.
+/data/
+/figures/
+/reports/
+/metadata/
+/logs/
+/research/
+
+#extras
+kaggle_comp/
+
+#sample
+refer/

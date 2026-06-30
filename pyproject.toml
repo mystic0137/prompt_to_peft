@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-to-peft"
+version = "0.1.0"
+description = "ML pipeline for prompt to PEFT experiments"
+authors = [{name = "Zakir"}]
+dependencies = [
+    "pandas",
+    "biopython",
+    "tqdm",
+    "numpy",
+    "scikit-learn",
+    "torch",
+    "transformers",
+    "datasets",
+    "accelerate",
+    "huggingface-hub",
+    "tabulate",
+    # PEFT (Phase 2)
+    "peft",
+    "trl",
+    "bitsandbytes",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
